@@ -70,7 +70,7 @@ Rajshahi University of Engineering & Technology (RUET), Bangladesh
 <h2 align="center">03 · PROFESSIONAL EXPERIENCE</h2>
 
 ### Research Assistant · Qatar University
-`Doha, Qatar` · `December 2024 – Present`
+`Doha, Qatar` · `December 2024 – August 2026`
 
 - Conducting research in artificial intelligence, machine learning, and computer vision.
 - Developing deep learning models for medical imaging, agricultural, and industrial applications.
